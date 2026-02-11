@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Space Runner",
+    "slug": "space-runner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "spacerunner",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": null,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alexandrejunior.spacerunner"
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.alexandrejunior.spacerunner"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
